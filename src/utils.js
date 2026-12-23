@@ -1,0 +1,2 @@
+export const idOf = (value) => typeof value === 'object' && value ? (value._id || value.id) : value
+export const arrayOf = (result, key) => { const data = result?.data ?? result; return Array.isArray(data) ? data : (data?.[key] ?? result?.[key] ?? []) }
